@@ -1,0 +1,19 @@
+node_modules/
+.venv/
+.env
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+
+# Vídeos
+*.mp4
+*.mpa
+*.mov
+*.avi
+*.mkv
+*.webm
+*.flv
+*.wmv
+*.m4v

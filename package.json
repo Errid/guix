@@ -1,0 +1,12 @@
+{
+  "name": "guilherme-portfolio",
+  "version": "1.0.0",
+  "description": "Portfólio de Fotografia & Cinema",
+  "scripts": {
+    "dev": "http-server --port 8000 --cors",
+    "start": "http-server --port 8000 --cors"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
